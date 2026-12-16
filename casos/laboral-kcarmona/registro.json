@@ -6,7 +6,7 @@
       "Sin expediente judicial ni administrativo. Gestión interna de recursos humanos.",
       "Relacionados solo como contexto (no se mezclan con este proceso): asunto Andrea Robles (casos/cppcr) y Exp. 25-001758-0641-LA."
     ],
-    "actualizado_el": "2026-11-24",
+    "actualizado_el": "2026-12-16",
     "reglas": [
       "Una sola fuente: este archivo. Todo lo demás en generados/ se regenera con: python3 herramientas/registro.py generar --caso casos/laboral-kcarmona",
       "No se borra: un registro corregido se reemplaza por otro con 'supersede' y 'razon'.",
@@ -2061,6 +2061,19 @@
       "verificado_el": "",
       "supersede": "",
       "razon": "Confirmar si la base es el salario bruto y con los recibos de los adelantos; no incluye la proporción del 1 al 17 o 18 de diciembre de 2026 ni los bonos.",
+      "folio": ""
+    },
+    {
+      "id": "R-108",
+      "fecha": "2026-12-16",
+      "tipo": "hecho",
+      "titulo": "Bases de la liquidación final de Kristell y Fiorella",
+      "afirmacion": "Adelantos de aguinaldo: ₡300 000 en total a cada una, según la Dirección Administrativa (Silvia). El salario se paga los sábados, por semana completa; la semana del 13 al 19 de diciembre se paga proporcional a los días laborados: Kristell 5 días (13 a 17), Fiorella 6 días (13 a 18). Salario diario usado: el pago semanal neto más la cuota obrera, entre 7 (Kristell ₡13 375,08; Fiorella ₡11 990,90). Vacaciones: Kristell 9 días, Fiorella 7, al salario diario de R-107. Resultado neto a pagar: Kristell ₡247 912,70; Fiorella ₡205 669,34.",
+      "fuente": "Conversación de la Dirección con la Dirección Administrativa, 16/12/2026 (texto pegado por la Dirección); R-106; R-107.",
+      "estado": "POR VERIFICAR",
+      "verificado_el": "",
+      "supersede": "",
+      "razon": "Confirmar con la planilla de Silvia antes de firmar; Isaac confirma si antes del 24/10 se rebajaba la cuota obrera, lo que subiría el aguinaldo.",
       "folio": ""
     }
   ],

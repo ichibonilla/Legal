@@ -3,7 +3,7 @@
 
 # Handoff — Grupo Poïesis — Kristell Carmona Soto: plan de mejora del desempeño
 
-Estado al 2026-11-24. Fuente única: `registro.json`.
+Estado al 2026-12-16. Fuente única: `registro.json`.
 
 ## Expedientes
 
@@ -301,7 +301,7 @@ Fechadas el 24/11/2026. Se agregó: (1) las vacaciones otorgadas por encima del 
 - R-038 — Expresiones verbales despectivas sobre el Dr. Bonilla y Poïesis ante compañeras
 - R-042 — Pacientes han preguntado por qué se mantiene a Kristel
 
-## Por verificar (72)
+## Por verificar (73)
 
 - N-001 — Código de Trabajo, art. 19: el contrato obliga a lo pactado y a la buena fe
 - N-002 — Código de Trabajo, art. 71: obligaciones de la persona trabajadora
@@ -375,6 +375,7 @@ Fechadas el 24/11/2026. Se agregó: (1) las vacaciones otorgadas por encima del 
 - R-102 — Reunión previa a la renuncia de Fiorella
 - R-106 — Pagos semanales de salario según las transferencias del BAC
 - R-107 — Aguinaldo 2026 calculado por la Dirección Administrativa
+- R-108 — Bases de la liquidación final de Kristell y Fiorella
 
 ## Registros reemplazados
 

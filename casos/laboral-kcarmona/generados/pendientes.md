@@ -18,7 +18,7 @@
 - **R-038** — Expresiones verbales despectivas sobre el Dr. Bonilla y Poïesis ante compañeras. Falta prueba: fecha, palabras textuales, lugar y personas presentes, anotadas el mismo día o en declaraciones firmadas voluntariamente.
 - **R-042** — Pacientes han preguntado por qué se mantiene a Kristel. Falta documentar cada caso: fecha, a quién se lo dijo, palabras y código del paciente. No se solicitan quejas a pacientes; se registra lo que expresan espontáneamente.
 
-## POR VERIFICAR (72)
+## POR VERIFICAR (73)
 
 - **N-001** — Código de Trabajo, art. 19: el contrato obliga a lo pactado y a la buena fe. Fuente: Código de Trabajo (Ley 2 de 1943), art. 19. SCIJ. Redactado de memoria; SCIJ no accesible desde la sesión del 25/10/2026.
 - **N-002** — Código de Trabajo, art. 71: obligaciones de la persona trabajadora. Fuente: Código de Trabajo, art. 71 (en particular incisos a, b y d). SCIJ. Cotejar incisos y redacción vigente en SCIJ.
@@ -92,7 +92,8 @@
 - **R-102** — Reunión previa a la renuncia de Fiorella. Fuente: fuentes/AUDIO_Reunion_renuncia_FVarela_previa.m4a, 21:00 a 23:45, 35:40 a 41:10, 37:04 a 38:08, 42:39 a 44:50 y 45:18 a 46:50; documentos/2026-11-17_Transcripcion_automatica_reunion_renuncia_FVarela.md. Fecha inferida (anterior a la carta del 17/11). La cifra de 10 días fue sustituida por 7 (R-096).
 - **R-106** — Pagos semanales de salario según las transferencias del BAC. Fuente: Hilo «🏦 Hacienda 🔥 (Carros - Contrato - Compra)», mensajes del 6/11/2026 (lista de transferencias programadas del BAC) y del 21/10/2026 (favoritos del BAC). Cálculo propio sobre las transferencias; confirmar con la planilla de la CCSS (Oficina Virtual) y con Contabilidad antes de la liquidación de Fiorella.
 - **R-107** — Aguinaldo 2026 calculado por la Dirección Administrativa. Fuente: Datos enviados por la Dirección, 16/12/2026. Confirmar si la base es el salario bruto y con los recibos de los adelantos; no incluye la proporción del 1 al 17 o 18 de diciembre de 2026 ni los bonos.
+- **R-108** — Bases de la liquidación final de Kristell y Fiorella. Fuente: Conversación de la Dirección con la Dirección Administrativa, 16/12/2026 (texto pegado por la Dirección); R-106; R-107. Confirmar con la planilla de Silvia antes de firmar; Isaac confirma si antes del 24/10 se rebajaba la cuota obrera, lo que subiría el aguinaldo.
 
-## Sin folio (142 de 142 vigentes)
+## Sin folio (143 de 143 vigentes)
 
 Se completan de una sola vez cuando llegue el expediente certificado.

@@ -3,7 +3,7 @@
 
 # Cronología — Grupo Poïesis — Kristell Carmona Soto: plan de mejora del desempeño
 
-Registro actualizado el 2026-11-24.
+Registro actualizado el 2026-12-16.
 
 | Fecha | ID | Estado | Hecho | Folio |
 |---|---|---|---|---|
@@ -88,6 +88,7 @@ Registro actualizado el 2026-11-24.
 | 2026-11-24 | R-104 | VERIFICADO | Decisiones de la Dirección sobre las salidas | — |
 | 2026-11-24 | R-105 | VERIFICADO | Salario de Fiorella como recepcionista | — |
 | 2026-12-16 | R-107 | POR VERIFICAR | Aguinaldo 2026 calculado por la Dirección Administrativa | — |
+| 2026-12-16 | R-108 | POR VERIFICAR | Bases de la liquidación final de Kristell y Fiorella | — |
 | — | R-017 | PENDIENTE | Quejas de pacientes sobre el trato de Kristel | — |
 | — | R-018 | PENDIENTE | Observaciones directas de la jefatura sobre trato inadecuado a pacientes | — |
 | — | R-019 | PENDIENTE | Comentarios negativos sobre la empresa | — |
