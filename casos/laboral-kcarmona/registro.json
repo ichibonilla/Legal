@@ -2049,6 +2049,19 @@
       "supersede": "",
       "razon": "Cálculo propio sobre las transferencias; confirmar con la planilla de la CCSS (Oficina Virtual) y con Contabilidad antes de la liquidación de Fiorella.",
       "folio": ""
+    },
+    {
+      "id": "R-107",
+      "fecha": "2026-12-16",
+      "tipo": "hecho",
+      "titulo": "Aguinaldo 2026 calculado por la Dirección Administrativa",
+      "afirmacion": "Periodo 1/12/2025 a 30/11/2026, solo salario base. Kristell: aguinaldo ₡363 063, adelantos pagados por Silvia ₡300 000, saldo ₡63 063, salario diario ₡12 110. Fiorella: aguinaldo ₡345 121, adelantos ₡300 000, saldo ₡45 121, salario diario ₡11 488.",
+      "fuente": "Datos enviados por la Dirección, 16/12/2026.",
+      "estado": "POR VERIFICAR",
+      "verificado_el": "",
+      "supersede": "",
+      "razon": "Confirmar si la base es el salario bruto y con los recibos de los adelantos; no incluye la proporción del 1 al 17 o 18 de diciembre de 2026 ni los bonos.",
+      "folio": ""
     }
   ],
   "evaluaciones": [
@@ -2620,6 +2633,22 @@
         "N-041",
         "N-015",
         "N-037",
+        "N-036"
+      ]
+    },
+    {
+      "id": "E-046",
+      "titulo": "Revisión del aguinaldo 2026 de Kristell y Fiorella",
+      "conclusion": "(1) Falta la proporción de diciembre de 2026, que se paga en la liquidación: unos ₡17 156 a Kristell (17 días) y ₡17 232 a Fiorella (18 días) [N-008, N-019]. (2) Un aguinaldo de ₡363 063 equivale a un salario bruto promedio de ₡363 063 al mes, inferior al mínimo de 2026 (₡405 710,70) y cercano al neto de ese mínimo; si se calculó sobre el neto, debe rehacerse sobre el bruto, porque el aguinaldo se calcula sobre lo devengado [N-019, N-038, R-106, R-107]. (3) La exclusión de los bonos es el riesgo principal: si se califican como salario, el aguinaldo sube en un doceavo de lo pagado por bonos en el periodo [N-031, R-029, R-050]. (4) Los adelantos deben constar con recibo firmado o transferencia [N-036].",
+      "depende_de": [
+        "N-008",
+        "N-019",
+        "N-038",
+        "R-106",
+        "R-107",
+        "N-031",
+        "R-029",
+        "R-050",
         "N-036"
       ]
     }

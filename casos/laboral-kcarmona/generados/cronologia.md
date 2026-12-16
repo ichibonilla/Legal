@@ -1,4 +1,4 @@
-<!-- Generado por herramientas/registro.py el 2026-11-24 a partir de registro.json. No editar a mano: los cambios se hacen en registro.json y se regenera. -->
+<!-- Generado por herramientas/registro.py el 2026-12-16 a partir de registro.json. No editar a mano: los cambios se hacen en registro.json y se regenera. -->
 
 
 # Cronología — Grupo Poïesis — Kristell Carmona Soto: plan de mejora del desempeño
@@ -87,6 +87,7 @@ Registro actualizado el 2026-11-24.
 | 2026-11-24 | R-103 | VERIFICADO | Días libres de Fiorella confirmados | — |
 | 2026-11-24 | R-104 | VERIFICADO | Decisiones de la Dirección sobre las salidas | — |
 | 2026-11-24 | R-105 | VERIFICADO | Salario de Fiorella como recepcionista | — |
+| 2026-12-16 | R-107 | POR VERIFICAR | Aguinaldo 2026 calculado por la Dirección Administrativa | — |
 | — | R-017 | PENDIENTE | Quejas de pacientes sobre el trato de Kristel | — |
 | — | R-018 | PENDIENTE | Observaciones directas de la jefatura sobre trato inadecuado a pacientes | — |
 | — | R-019 | PENDIENTE | Comentarios negativos sobre la empresa | — |
