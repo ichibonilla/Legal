@@ -1,9 +1,9 @@
-<!-- Generado por herramientas/registro.py el 2026-12-16 a partir de registro.json. No editar a mano: los cambios se hacen en registro.json y se regenera. -->
+<!-- Generado por herramientas/registro.py el 2026-12-17 a partir de registro.json. No editar a mano: los cambios se hacen en registro.json y se regenera. -->
 
 
 # Handoff — Grupo Poïesis — Kristell Carmona Soto: plan de mejora del desempeño
 
-Estado al 2026-12-16. Fuente única: `registro.json`.
+Estado al 2026-12-17. Fuente única: `registro.json`.
 
 ## Expedientes
 
@@ -285,6 +285,12 @@ Fechadas el 24/11/2026. Se agregó: (1) las vacaciones otorgadas por encima del 
 (1) Falta la proporción de diciembre de 2026, que se paga en la liquidación: unos ₡17 156 a Kristell (17 días) y ₡17 232 a Fiorella (18 días) [N-008, N-019]. (2) Un aguinaldo de ₡363 063 equivale a un salario bruto promedio de ₡363 063 al mes, inferior al mínimo de 2026 (₡405 710,70) y cercano al neto de ese mínimo; si se calculó sobre el neto, debe rehacerse sobre el bruto, porque el aguinaldo se calcula sobre lo devengado [N-019, N-038, R-106, R-107]. (3) La exclusión de los bonos es el riesgo principal: si se califican como salario, el aguinaldo sube en un doceavo de lo pagado por bonos en el periodo [N-031, R-029, R-050]. (4) Los adelantos deben constar con recibo firmado o transferencia [N-036].
 
 > Advertencia: N-008 está POR VERIFICAR. N-019 está POR VERIFICAR. R-106 está POR VERIFICAR. R-107 está POR VERIFICAR. N-031 está POR VERIFICAR. R-050 está POR VERIFICAR. N-036 está POR VERIFICAR.
+
+### E-047 — Revisión de la constancia de finalización de Kristell (versión de la abogada)
+
+Los montos cuadran con R-108: total ₡547 912,70 = ₡300 000 de adelantos + ₡247 912,70 transferidos. Corregido: salario y vacaciones en bruto con la cuota obrera aparte, aguinaldo separado por periodo, adelantos y transferencia desglosados, liberalidad de las vacaciones, no corresponden preaviso ni cesantía, gastos de la tarjeta sujetos a conciliación con comprobantes, confidencialidad y no conservación de copias, desactivación de accesos, certificado del art. 35, quitado el salto de página que dejaba una hoja en blanco. Pendiente: acreditar el poder de la Licda. Mora para representar a la sociedad, o que firme el representante legal.
+
+> Advertencia: R-107 está POR VERIFICAR. R-108 está POR VERIFICAR.
 
 ## Pendientes (12)
 
