@@ -94,6 +94,6 @@
 - **R-107** — Aguinaldo 2026 calculado por la Dirección Administrativa. Fuente: Datos enviados por la Dirección, 16/12/2026. Confirmar si la base es el salario bruto y con los recibos de los adelantos; no incluye la proporción del 1 al 17 o 18 de diciembre de 2026 ni los bonos.
 - **R-108** — Bases de la liquidación final de Kristell y Fiorella. Fuente: Conversación de la Dirección con la Dirección Administrativa, 16/12/2026 (texto pegado por la Dirección); R-106; R-107. Confirmar con la planilla de Silvia antes de firmar; Isaac confirma si antes del 24/10 se rebajaba la cuota obrera, lo que subiría el aguinaldo.
 
-## Sin folio (143 de 143 vigentes)
+## Sin folio (144 de 144 vigentes)
 
 Se completan de una sola vez cuando llegue el expediente certificado.
