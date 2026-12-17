@@ -292,6 +292,12 @@ Los montos cuadran con R-108: total ₡547 912,70 = ₡300 000 de adelantos + �
 
 > Advertencia: R-107 está POR VERIFICAR. R-108 está POR VERIFICAR.
 
+### E-048 — Revisión de la constancia de finalización de Fiorella (versión de la abogada)
+
+Montos correctos: ₡505 669,34 = ₡300 000 de adelantos + ₡205 669,34 transferidos. La fecha del encabezado y el último día decían 17 de diciembre, mientras el salario llega al 18 y la firma es el 18; se unificó en el 18 (preaviso del 18/11 al 18/12). Mismas correcciones que E-047, y la entrega incluye la documentación de los formularios de aseguradoras. Por verificar: que Fiorella hizo videos. Riesgo residual no cubierto por la constancia: diferencia contra el salario mínimo y reclamo de bonos (arts. 11 y 413, un año desde la terminación).
+
+> Advertencia: R-106 está POR VERIFICAR. R-107 está POR VERIFICAR. R-108 está POR VERIFICAR.
+
 ## Pendientes (12)
 
 - R-017 — Quejas de pacientes sobre el trato de Kristel

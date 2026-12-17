@@ -2675,6 +2675,20 @@
         "R-108"
       ],
       "conclusion": "Los montos cuadran con R-108: total ₡547 912,70 = ₡300 000 de adelantos + ₡247 912,70 transferidos. Corregido: salario y vacaciones en bruto con la cuota obrera aparte, aguinaldo separado por periodo, adelantos y transferencia desglosados, liberalidad de las vacaciones, no corresponden preaviso ni cesantía, gastos de la tarjeta sujetos a conciliación con comprobantes, confidencialidad y no conservación de copias, desactivación de accesos, certificado del art. 35, quitado el salto de página que dejaba una hoja en blanco. Pendiente: acreditar el poder de la Licda. Mora para representar a la sociedad, o que firme el representante legal."
+    },
+    {
+      "id": "E-048",
+      "fecha": "2026-12-17",
+      "titulo": "Revisión de la constancia de finalización de Fiorella (versión de la abogada)",
+      "depende_de": [
+        "R-103",
+        "R-104",
+        "R-105",
+        "R-106",
+        "R-107",
+        "R-108"
+      ],
+      "conclusion": "Montos correctos: ₡505 669,34 = ₡300 000 de adelantos + ₡205 669,34 transferidos. La fecha del encabezado y el último día decían 17 de diciembre, mientras el salario llega al 18 y la firma es el 18; se unificó en el 18 (preaviso del 18/11 al 18/12). Mismas correcciones que E-047, y la entrega incluye la documentación de los formularios de aseguradoras. Por verificar: que Fiorella hizo videos. Riesgo residual no cubierto por la constancia: diferencia contra el salario mínimo y reclamo de bonos (arts. 11 y 413, un año desde la terminación)."
     }
   ]
 }
