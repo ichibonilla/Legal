@@ -1,4 +1,4 @@
-<!-- Generado por herramientas/registro.py el 2026-12-16 a partir de registro.json. No editar a mano: los cambios se hacen en registro.json y se regenera. -->
+<!-- Generado por herramientas/registro.py el 2026-12-17 a partir de registro.json. No editar a mano: los cambios se hacen en registro.json y se regenera. -->
 
 
 # Pendientes y por verificar
